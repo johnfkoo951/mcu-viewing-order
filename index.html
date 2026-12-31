@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marvel MCU Viewing Order</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0a0a0a; color: #eee; margin: 0; padding: 20px; }
+header { text-align: center; margin-bottom: 30px; }
+h1 { color: #e62429; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.card { background: #1a1a1a; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.5); transition: transform 0.2s; }
+.card:hover { transform: translateY(-4px); }
+.poster { height: 380px; background: #222 center/cover no-repeat; position: relative; }
+.poster::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 60px; background: linear-gradient(transparent, #1a1a1a); }
+.info { padding: 16px; }
+h3 { margin: 0 0 4px; font-size: 1.2rem; }
+.en { color: #aaa; font-size: 0.9rem; margin: 0 0 8px; }
+.meta { color: #888; font-size: 0.85rem; margin-bottom: 10px; }
+.badge { display: inline-block; background: #2e7d32; color: white; padding: 4px 10px; border-radius: 20px; font-size: 0.8rem; margin-bottom: 8px; }
+.score { color: #ffd700; font-weight: bold; }
+.note { font-size: 0.9rem; color: #ccc; margin: 8px 0; }
+.platform { color: #42a5f5; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<header>
+<h1>Marvel MCU 영화 보는 순서</h1>
+<p>개봉 순서 (Release Order) · 2026.12 기준</p>
+</header>
+<div class="grid">
+<div class="card">
+<div class="poster" style="background-image:url('https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg')"></div>
+<div class="info">
+<h3>아이언맨</h3>
+<p class="en">Iron Man</p>
+<p class="meta">2008 · Phase 1</p>
+<span class="badge">쿠키영상 O</span>
+<p class="score">★ 94%</p>
+<p class="note">MCU의 시작. 토니 스타크의 출생.</p>
+<p class="platform">디즈니+</p>
+</div>
+</div>
+<div class="card">
+<div class="poster" style="background-image:url('https://image.tmdb.org/t/p/w500/gKzYx79y0AQTL4UAk1cBQJ3FTY9.jpg')"></div>
+<div class="info">
+<h3>인크레더블 헬크</h3>
+<p class="en">The Incredible Hulk</p>
+<p class="meta">2008 · Phase 1</p>
+<span class="badge">쿠키영상 O (프리)</span>
+<p class="score">★ 68%</p>
+<p class="note">토니 스타크가 로스 장군을 찾아감.</p>
+<p class="platform">디즈니+</p>
+</div>
+</div>
+<!-- 더 많은 카드는 이어서 추가 가능 -->
+</div>
+<p style="text-align:center; color:#666; margin-top:40px;">전체 39편 리스트는 업데이트 예정. 현재 샘플 버전입니다.</p>
+</body>
+</html>
